@@ -1,0 +1,45 @@
+/* zezo. tarzi - atelier charcoal, champagne brass, high-contrast serif */
+:root{--scheme:dark;--bg:#16130f;--bg2:#1d1914;--card:#221d17;--line:rgba(240,225,200,.1);--line2:rgba(201,169,110,.35);--tx:#f3ebdd;--tx2:#d9cfbf;--mut:#a39886;--acc:#c9a96e;--acc2:#e3c992;--accTx:#16130f;--btn:#c9a96e;--in:#1a1612;--glow:rgba(201,169,110,.08);--disp:'Bodoni Moda',serif;--dispAr:'Noto Naskh Arabic',serif;--dispW:700;--r:2px;--rb:0}
+html[lang=en] h1,html[lang=en] h2{font-weight:500;letter-spacing:-.01em}
+html[lang=en] h1 em,html[lang=en] h2 em{font-style:italic;color:var(--acc2)}
+.brand b{font-family:var(--disp);font-style:italic;font-weight:600;font-size:24px;letter-spacing:.02em;text-transform:lowercase}
+html[lang=ar] .brand b{font-family:var(--disp)}
+.hero.cine .hero-media:after{background:linear-gradient(90deg,rgba(22,19,15,.9),rgba(22,19,15,.2) 70%),linear-gradient(0deg,#16130f,transparent 40%)}
+html[dir=rtl] .hero.cine .hero-media:after{background:linear-gradient(270deg,rgba(22,19,15,.9),rgba(22,19,15,.2) 70%),linear-gradient(0deg,#16130f,transparent 40%)}
+.marquee{background:transparent;border-color:var(--line2)}.mq div{font-family:var(--disp);font-style:italic;font-size:22px;color:var(--acc2)}.mq i{color:var(--acc)}
+.marquee:before{content:"";display:block;height:1px;background:repeating-linear-gradient(90deg,var(--acc) 0 8px,transparent 8px 14px)}
+.sv-vid,.vf,.wall figure,.reel{border-radius:0}
+.wall figure{border:1px solid var(--line2);padding:6px;background:#1d1914}
+.why-c{border-top:2px solid var(--acc)}.why-c .n{font-family:var(--disp);font-style:italic;color:var(--acc);font-size:32px}
+.stars{color:var(--acc)}
+.foot{background:#0f0d0a}
+/* measurement guide */
+.mg{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:start}
+.mg-stage{position:sticky;top:90px;display:grid;grid-template-columns:200px 1fr;gap:20px;align-items:center;background:var(--card);border:1px solid var(--line2);padding:24px}
+.mg-art svg{width:200px;height:300px}
+.mg-art .fm{fill:#2c251d;stroke:var(--acc);stroke-width:1.2}
+.mg-art .ms{stroke:rgba(201,169,110,.45);stroke-width:1;fill:none}.mg-art .dash{stroke-dasharray:4 4}
+.mg-art .st{fill:#3a3127}
+.mg-art .mp{fill:#16130f;stroke:var(--acc);stroke-width:2;cursor:pointer;transition:.2s}
+.mg-art .mp.ok{fill:var(--acc)}
+.mg-art .mp.on{fill:var(--acc2);stroke:#fff;r:11;filter:drop-shadow(0 0 6px rgba(227,201,146,.8))}
+.mg-how h3{font:500 34px/1.1 var(--disp);font-style:italic;color:var(--acc2);margin:4px 0 8px}
+html[lang=ar] .mg-how h3{font-family:var(--dispAr);font-style:normal}
+.mg-how p:last-child{color:var(--tx2)}
+.mg-tip{grid-column:1/-1;font-size:13px;color:var(--mut);border-top:1px dashed var(--line2);padding-top:10px}
+.mg-ctl{background:var(--card);border:1px solid var(--line);padding:22px;display:grid;gap:12px}
+.mg-l{font-weight:700;font-size:14px}
+.mg-g{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.mg-g button,.mg-way button{padding:11px 8px;border:1px solid var(--line2);font-weight:600;font-size:14px}
+.mg-g button.on,.mg-way button.on{background:var(--acc);color:#16130f;border-color:var(--acc)}
+.mg-way{display:grid;grid-template-columns:1fr 1fr;gap:0}
+.mg-ins{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.mg-in{display:grid;gap:4px;font-size:13px;color:var(--mut);padding:6px;border:1px solid transparent;transition:.2s}
+.mg-in.on{border-color:var(--acc);color:var(--acc2)}
+.mg-in div{position:relative}.mg-in input{width:100%;padding-inline-end:34px}
+.mg-in i{position:absolute;inset:0 10px 0 auto;display:grid;place-items:center;font-style:normal;font-size:12px;color:var(--mut)}
+.mg-2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.mg-ok{display:flex;flex-wrap:wrap;gap:10px;align-items:center;color:var(--acc2)}
+.feat input,.feat select,.feat label{min-width:0}
+@media (max-width:900px){.mg{grid-template-columns:1fr}.mg-stage{position:static}}
+@media (max-width:560px){.mg-stage{grid-template-columns:1fr;justify-items:center;text-align:center;padding:16px}.mg-ins{grid-template-columns:1fr 1fr}.mg-2{grid-template-columns:1fr}.mg-ctl{padding:16px}.top:not(.solid) .btn.pri{display:none}}
